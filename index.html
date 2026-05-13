@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🧠 Memory Match Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-blobs">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+  </div>
+
+  <div class="container">
+    <h1 class="title">🧠 Memory Match!</h1>
+    <p class="subtitle">Flip cards and find matching pairs!</p>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span class="stat-label">⏱ Time</span>
+        <span class="stat-value" id="timer">0s</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">🔄 Moves</span>
+        <span class="stat-value" id="moves">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">⭐ Pairs</span>
+        <span class="stat-value" id="pairs">0 / 8</span>
+      </div>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <button class="restart-btn" id="restartBtn">🔁 New Game</button>
+  </div>
+
+  <!-- Win Modal -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <div class="modal-emoji">🎉</div>
+      <h2>You Won!</h2>
+      <p id="modal-message">Amazing job!</p>
+      <button class="restart-btn" id="playAgainBtn">🎮 Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
